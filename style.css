@@ -1,0 +1,18 @@
+body{
+background-color: #00FFFF;
+font-family: 'Roboto' sans-serif;
+margin: 35px;
+color: 
+}
+h1{
+  coior: #E32636;
+background-color: #000000
+text-align: center;
+padding: 25px  ;
+ border-radius: 20px;
+}
+h2 {
+  color: #007FFF
+border-bottom: 2px solid #66FF00
+padding-bottom:8px;
+}
